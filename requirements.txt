@@ -1,0 +1,3 @@
+# Python command-line engines used by username-scan features
+maigret
+sherlock-project
